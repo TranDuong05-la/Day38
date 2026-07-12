@@ -1,0 +1,116 @@
+.wrapper {
+    width: min(900px, 90%);
+    margin: 0 auto;
+    padding: 60px 0;
+    transition: background .25s, color .25s;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+
+    h1 {
+        color: #1e3a8a;
+        margin: 0;
+    }
+
+    button {
+        border: none;
+        background: #1e293b;
+        color: white;
+        padding: 10px 18px;
+        border-radius: 10px;
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.section {
+    background: white;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+
+    h3 {
+        margin: 0;
+        color: #1e293b;
+    }
+}
+
+.sectionButtons {
+    display: flex;
+    gap: 8px;
+
+    button {
+        border: none;
+        background: #2563eb;
+        color: white;
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+
+        &:hover {
+            background: #1d4ed8;
+        }
+    }
+}
+
+.list {
+    color: #64748b;
+    font-size: 14px;
+
+    div {
+        padding: 6px 0;
+    }
+}
+
+/* dark theme (chỉ áp dụng cho page này) */
+
+.dark {
+    background: #0f172a;
+    border-radius: 20px;
+    color: #e2e8f0;
+
+    .header h1 {
+        color: #38bdf8;
+    }
+
+    .section {
+        background: #1e293b;
+        box-shadow: none;
+    }
+
+    .sectionHeader h3 {
+        color: #e2e8f0;
+    }
+
+    .list {
+        color: #94a3b8;
+    }
+}
+
+@media (max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

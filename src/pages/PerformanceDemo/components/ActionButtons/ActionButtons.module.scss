@@ -1,0 +1,21 @@
+.wrapper {
+    display: flex;
+    gap: 12px;
+
+    button {
+        flex: 1;
+        border: none;
+        background: #2563eb;
+        color: white;
+        padding: 12px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background .25s;
+
+        &:hover {
+            background: #1d4ed8;
+        }
+    }
+}

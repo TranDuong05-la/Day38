@@ -1,0 +1,40 @@
+.wrapper {
+    width: min(900px, 90%);
+    margin: 0 auto;
+    padding: 60px 0;
+
+    h1 {
+        color: #1e3a8a;
+        margin-bottom: 28px;
+    }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+    h3 {
+        margin: 0 0 12px;
+        color: #1e293b;
+    }
+
+    div {
+        color: #64748b;
+        font-size: 14px;
+        padding: 6px 0;
+    }
+}
+
+@media (max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

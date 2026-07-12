@@ -1,0 +1,62 @@
+.button{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:58px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,.35);
+
+    transition:.3s;
+
+    z-index:999;
+}
+
+.button:hover{
+
+    transform:
+
+    translateY(-4px)
+
+    scale(1.08);
+
+    background:#1d4ed8;
+}
+
+.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateY(0);
+}
+
+.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateY(20px);
+
+    pointer-events:none;
+}

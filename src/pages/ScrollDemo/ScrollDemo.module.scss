@@ -1,0 +1,52 @@
+.wrapper{
+
+    width:min(1000px,90%);
+
+    margin:auto;
+
+    padding:60px 0;
+}
+
+.wrapper h1{
+
+    color:#1e3a8a;
+
+    margin-bottom:20px;
+}
+
+.wrapper>p{
+
+    margin-bottom:40px;
+
+    color:#64748b;
+}
+
+.card{
+
+    background:white;
+
+    padding:35px;
+
+    margin-bottom:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.06);
+}
+
+.card h2{
+
+    margin-bottom:15px;
+
+    color:#1e293b;
+}
+
+.card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+}

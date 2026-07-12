@@ -1,0 +1,29 @@
+.wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 0 40px;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    z-index: 500;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .wrapper {
+        padding: 0 16px;
+        gap: 12px;
+    }
+}

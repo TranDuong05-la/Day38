@@ -1,0 +1,44 @@
+.wrapper {
+    width: min(800px, 90%);
+    margin: 0 auto;
+    padding: 60px 0;
+
+    h1 {
+        color: #1e3a8a;
+        margin-bottom: 28px;
+    }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    button {
+        border: none;
+        background: #2563eb;
+        color: white;
+        padding: 12px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background .25s;
+
+        &:hover {
+            background: #1d4ed8;
+        }
+    }
+}
+
+@media (max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

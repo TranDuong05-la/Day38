@@ -1,0 +1,137 @@
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    rgba(0,0,0,.45);
+
+    backdrop-filter:blur(4px);
+
+    animation:
+    fadeIn .3s forwards;
+
+    z-index:999;
+}
+
+.overlayClosing{
+
+    animation:
+    fadeOut .3s forwards;
+}
+
+.modal{
+
+    width:550px;
+
+    max-width:90%;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.2);
+
+    animation:
+    popup .3s forwards;
+
+    outline:none;
+}
+
+.modalClosing{
+
+    animation:
+    popupClose .3s forwards;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+from{
+
+    opacity:0;
+
+}
+
+to{
+
+    opacity:1;
+
+}
+
+}
+
+@keyframes fadeOut{
+
+from{
+
+    opacity:1;
+
+}
+
+to{
+
+    opacity:0;
+
+}
+
+}
+
+@keyframes popup{
+
+from{
+
+    opacity:0;
+
+    transform:
+    translateY(-30px)
+    scale(.9);
+
+}
+
+to{
+
+    opacity:1;
+
+    transform:
+    translateY(0)
+    scale(1);
+
+}
+
+}
+
+@keyframes popupClose{
+
+from{
+
+    opacity:1;
+
+    transform:
+    translateY(0)
+    scale(1);
+
+}
+
+to{
+
+    opacity:0;
+
+    transform:
+    translateY(-20px)
+    scale(.9);
+
+}
+
+}

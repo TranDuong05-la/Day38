@@ -1,0 +1,158 @@
+.wrapper {
+    width: min(1000px, 90%);
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+
+    h1 {
+        color: #1e3a8a;
+        margin-bottom: 12px;
+    }
+
+    p {
+        color: #64748b;
+        font-size: 16px;
+    }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.demoCard {
+    background: white;
+    border-radius: 18px;
+    padding: 26px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+    h3 {
+        margin: 0 0 8px;
+        color: #1e293b;
+        font-size: 16px;
+    }
+
+    p {
+        margin: 0 0 18px;
+        color: #64748b;
+        font-size: 13.5px;
+        line-height: 1.6;
+        min-height: 42px;
+    }
+
+    button {
+        width: 100%;
+        border: none;
+        background: #2563eb;
+        color: white;
+        padding: 12px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background .25s;
+
+        &:hover {
+            background: #1d4ed8;
+        }
+    }
+}
+
+.refButtons {
+    display: flex;
+    gap: 8px;
+
+    button {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+}
+
+.logBox {
+    margin-top: 32px;
+    background: white;
+    border-radius: 16px;
+    padding: 22px 26px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+    h4 {
+        margin: 0 0 12px;
+        color: #1e293b;
+    }
+
+    ul {
+        margin: 0;
+        padding-left: 18px;
+        color: #64748b;
+        font-size: 13px;
+        line-height: 1.9;
+    }
+}
+
+/* modal content shared */
+
+.actions {
+    margin-top: 28px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.confirm {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    background: #2563eb;
+    color: white;
+    transition: background .25s;
+
+    &:hover {
+        background: #1d4ed8;
+    }
+}
+
+/* custom className demo — dark theme override */
+
+.customOverlay {
+    background: rgba(15, 23, 42, .75) !important;
+}
+
+.customModal {
+    background: #0f172a !important;
+    color: #e2e8f0;
+
+    h2 {
+        color: #38bdf8;
+    }
+
+    p {
+        color: #94a3b8;
+    }
+}
+
+.customConfirm {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    background: #38bdf8;
+    color: #0f172a;
+    transition: background .25s;
+
+    &:hover {
+        background: #0ea5e9;
+    }
+}
+
+@media (max-width: 800px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

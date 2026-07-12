@@ -1,0 +1,22 @@
+.wrapper {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+
+    h3 {
+        margin: 0 0 12px;
+        color: #1e293b;
+    }
+
+    div {
+        padding: 8px 0;
+        color: #64748b;
+        font-size: 14px;
+        border-top: 1px solid #f1f5f9;
+
+        &:first-of-type {
+            border-top: none;
+        }
+    }
+}
